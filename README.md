@@ -6,7 +6,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22898109.svg)](https://doi.org/10.5281/zenodo.22898109)
 
-> Montes Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
+> Montes-Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
 
 A Python and PyBullet implementation of the basal ganglia model described in Gonzalez et al. (2000) and Prescott et al. (2006), using the actual Khepera I geometry and gripper, and reproducing the original foraging task in a modern rigid-body physics simulation.
 
@@ -76,7 +76,7 @@ python3 aggregate_sweep_results.py
 
 If you use this code, please cite:
 
-> Montes Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
+> Montes-Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
 
 Code archive (Zenodo): https://doi.org/10.5281/zenodo.22898109
 

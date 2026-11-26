@@ -3,9 +3,10 @@ message: "If you use this software, please cite it as below."
 title: "EASA: Embedded Action Selection Architecture -- a basal ganglia robot model under realistic contact physics"
 type: software
 authors:
-  - family-names: "Montes González"
+  - family-names: "Montes-Gonzalez"
     given-names: "Fernando"
     affiliation: "Universidad Veracruzana"
+    orcid: "https://orcid.org/0000-0002-8024-3023"
 repository-code: "https://github.com/ferdiex/easa"
 license: MIT
 identifiers:
@@ -31,9 +32,10 @@ preferred-citation:
   type: unpublished
   title: "Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics"
   authors:
-    - family-names: "Montes González"
+    - family-names: "Montes-Gonzalez"
       given-names: "Fernando"
       affiliation: "Universidad Veracruzana"
+      orcid: "https://orcid.org/0000-0002-8024-3023"
   year: 2026
   month: 9
   doi: "10.20944/preprints202609.2037.v1"
