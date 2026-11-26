@@ -4,7 +4,8 @@
 
 # Walking and Chewing Gum: A Vertebrate Basal Ganglia Robot under Realistic Contact Physics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22898109.svg)](https://doi.org/10.5281/zenodo.22898109)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22898109.svg)](https://doi.org/10.5281/zenodo.22898109) **Code**
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567299.svg)](https://doi.org/10.5281/zenodo.24567299) **Data**
 
 > Montes-Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
 
@@ -79,6 +80,8 @@ If you use this code, please cite:
 > Montes-Gonzalez, F. (2026). *Walking and Chewing Gum: A Basal Ganglia Vertebrate Robot Under Realistic Contact Physics*. Preprints.org. https://doi.org/10.20944/preprints202609.2037.v1
 
 Code archive (Zenodo): https://doi.org/10.5281/zenodo.22898109
+
+Simulation data (Zenodo): https://doi.org/10.5281/zenodo.24567299 -- the 165 reference-mode and 76 convergence-mode runs analyzed in the paper, with per-run logs, metadata and aggregated statistics.
 
 ## License
 
